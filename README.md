@@ -11,6 +11,7 @@ Plain HTML, no build step:
 - `files/` – paper and syllabus PDFs
 - `.github/workflows/deploy.yml` – publishes the site; pulls the CV from Dropbox on every push and once a day
 - `images/` – headshot
+- `sitemap.xml`, `robots.txt` – help Google find the pages; add any new page to `sitemap.xml`
 
 To add a paper, copy an existing `<li>` block in `research.html`, edit it, drop the PDF in `files/`, then commit and push. The site updates within a minute or two.
 
